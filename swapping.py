@@ -1,4 +1,4 @@
-# cloud task 1
+# claude task 1
 
 name = "Muhammed"
 place = "India"
@@ -12,7 +12,7 @@ last_name = input("Enter your last name: ")
 
 print("Hello.. " + first_name + " " + last_name)
 
-# cloud task 2
+# claude task 2
 
 a = 10
 b = 20
@@ -35,7 +35,7 @@ quantity = 5
 total = price * quantity
 print("Total Cost: " + str(total))
 
-# cloud task 3
+# claude task 3
 
 name = input("Enter your name: ")
 mathematical = int(input("Enter your mathematical mark: "))
