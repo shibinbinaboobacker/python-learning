@@ -11,11 +11,11 @@
 
 rent = int(input("Enter the hostel rent amount: "))
 food = int(input("Enter the food order amount: "))
-electricity_bill = int(input("Enter the electricity bill amount: "))
+electricity_units = int(input("Enter the electricity units consumed: "))
 charge_per_unit = int(input("Enter the charge per unit: "))
 persons = int(input("Enter the number of persons living in the hostel: "))
 
-total_bill = electricity_bill * charge_per_unit
+total_bill = electricity_units * charge_per_unit
 
 output = (food + rent + total_bill) // persons
 
